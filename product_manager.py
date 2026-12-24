@@ -21,6 +21,19 @@ class ProductManager:
         for product in self.products:
             total_value += product.price*product.quantity
         print(f"Ukupna vrednost svih proizvoda je: {total_value}")
+    
+    def remove_product(self,product_name:str):
+        """Uklanja proizvod prema imenu"""
+        for product in self.products:
+            if product.name == product_name:
+                self.products.remove(product)
+                print(f"Uklonili ste proizvod {product_name} iz liste proizvoda")
+                break
+        else:
+            print(f"Proizvod koji pokusavate da uklonite {product_name}, nije u listi proizvoda")
+        print("Trenutno imate na raspolaganju:")
+        self.show_all_products()
+    
 
 
 
