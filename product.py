@@ -8,7 +8,7 @@ class Product:
         """Metod za prikaz informacija o proizvodu"""
         return self.name, self.price, self.quantity
         
-    def update_product_quantity(self, prodata_kolicina: int) -> int | str:
+    def update_product_quantity(self, prodata_kolicina: int) -> int | None:
         """Metod za azuriranje kolicine proizvoda"""
         if prodata_kolicina > 0 and prodata_kolicina <= self.quantity:
             self.quantity -= prodata_kolicina  

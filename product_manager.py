@@ -17,7 +17,7 @@ class ProductManager:
             print(f"Proizvod: {name}, cena: {price}, kolicina: {quantity}.")
 
         
-    def total_value(self) -> None:
+    def total_value(self) -> float:
         """Prikazuje ukupne vrednosti svih proizvoda"""
         total_value = 0 
         for product in self.products:
