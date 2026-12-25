@@ -4,9 +4,9 @@ class Product:
         self.price = price
         self.quantity = quantity
         
-    def product_description(self) -> None:
+    def product_description(self) -> tuple:
         """Metod za prikaz informacija o proizvodu"""
-        print(f"Ime proizvoda: {self.name}, cena: {self.price}, kolicina: {self.quantity}")
+        return self.name, self.price, self.quantity
         
     def update_product_quantity(self, prodata_kolicina: int) -> int | str:
         """Metod za azuriranje kolicine proizvoda"""
@@ -15,7 +15,5 @@ class Product:
             return self.quantity
         elif prodata_kolicina > self.quantity:
             print(f"Nemate dovoljnu kolicinu proizvoda {self.name} na zalihama")
-            return"transakcija nije uspela"
         elif prodata_kolicina <= 0:
             print("Prodata kolicina mora biti veca od nule")
-            return "transakcija nije uspela"
